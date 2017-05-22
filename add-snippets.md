@@ -13,6 +13,13 @@ api = builder.build();
 let app = KiiApp("___APPID___", appKey: "___APPKEY___", site: .jp)
 let api = ThingIFAPI(app, owner: owner)
 ```
+* JS
+```javascript
+let ThingIF = require('thing-if.js');
+
+const app = new ThingIF.App("___APPID___", "___APPKEY___", ThingIF.Site.JP);
+const api = new ThingIF.ThingIFAPI(owner, accessToken, app);
+```
 
 2. Execute Onboard
 3. Update thing type 
