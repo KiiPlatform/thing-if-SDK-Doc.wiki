@@ -3,7 +3,8 @@
 ```java
 KiiApp app = new KiiApp("___APPID___", "___APPKEY___", Site.JP);
 ThingIFAPI.Builder builder = ThingIFAPI.Builder.newBuilder(getApplicationContext(), app, owner);
-builder.registerAction("___ALIAS1___", "___ALIAS1_ACTION___", Alias1Action.class);
+builder.registerAction("___ALIAS1___", "___ALIAS1_ACTION1___", Alias1Action1.class);
+builder.registerAction("___ALIAS1___", "___ALIAS1_ACTION2___", Alias1Action2.class);
 ThingIFAPI api = builder.build();
 ```
 * iOS
@@ -20,6 +21,7 @@ const api = new ThingIF.ThingIFAPI(owner, accessToken, app);
 ```
 
 2. Execute Onboard
+
 3. Update thing type 
 4. Update firmware version 
 5. Command Operations
