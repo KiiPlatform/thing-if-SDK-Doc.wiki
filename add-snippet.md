@@ -1,4 +1,14 @@
 1. Create ThingIFAPI(especially for Android) 
+
+```java
+ThingIFAPI api;
+
+KiiApp app = new KiiApp("___APPID___", "___APPKEY___", Site.JP);
+ThingIFAPI.Builder builder = ThingIFAPI.Builder.newBuilder(getApplicationContext(), app, owner);
+builder.registerAction("___ALIAS1___", "___ALIAS1_ACTION___", Alias1Action.class);
+api = builder.build();
+```
+
 2. Execute Onboard
 3. Update thing type 
 4. Update firmware version 
