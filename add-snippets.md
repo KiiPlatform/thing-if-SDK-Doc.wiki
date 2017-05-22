@@ -11,7 +11,7 @@ api = builder.build();
 * iOS
 ```swift
 let app = KiiApp("___APPID___", appKey: "___APPKEY___", site: .jp)
-let api = ThingIFAPI(api, owner: owner)
+let api = ThingIFAPI(app, owner: owner)
 ```
 
 2. Execute Onboard
