@@ -21,7 +21,22 @@ const api = new ThingIF.ThingIFAPI(owner, accessToken, app);
 ```
 
 2. Execute Onboard
-
+* Android
+```java
+try {
+  String vendorThingID = "nbvadgjhcbn";
+  String thingPassword = "123456";
+  OnboardWithVendorThingIDOptions.Builder builder = new OnboardWithVendorThingIDOptions.Builder();
+  builder.setThingType("AirConditioner");
+  builder.setFirmwareVersion(firmwareVerssion);
+  builder.setThingProperties(new JSONObject());
+  builder.setLayoutPosition(LayoutPosition.STANDALONE);
+  OnboardWithVendorThingIDOptions options = builder.build();
+  api.onboard(vendorThingID, thingPassword, options);
+} catch (ThingIFException e) {
+  // Handle the error.
+}
+```
 3. Update thing type 
 4. Update firmware version 
 5. Command Operations
